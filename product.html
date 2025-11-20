@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Product • VoltMart</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><div class="logo">⚡</div><div>VoltMart</div></div>
+    <nav class="nav"><a href="index.html">Home</a><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></nav>
+  </header>
+
+  <main class="container">
+    <div id="product-detail"></div>
+
+    <section style="margin-top:20px">
+      <h3>Similar items</h3>
+      <div id="similar" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> VoltMart • Demo</footer>
+
+  <script src="products.js"></script>
+  <script src="scripts.js"></script>
+  <script>initProduct();</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Login • VoltMart</title><link rel="stylesheet" href="styles.css"/></head>
+<body>
+  <header class="header"><div class="brand"><div class="logo">⚡</div><div>VoltMart</div></div><nav class="nav"><a href="index.html">Home</a></nav></header>
+
+  <main class="container">
+    <div class="auth-card" style="max-width:420px;margin:40px auto;">
+      <h2 style="margin-top:0">Welcome back</h2>
+      <form id="login-form" style="display:flex;flex-direction:column;gap:12px">
+        <input id="email" type="email" placeholder="Email" required>
+        <input id="password" type="password" placeholder="Password" required>
+        <div style="display:flex;gap:10px">
+          <button class="btn primary" type="submit">Login</button>
+          <a class="btn" href="signup.html">Sign up</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> VoltMart</footer>
+
+  <script>
+    document.getElementById('year') && (document.getElementById('year').textContent = new Date().getFullYear());
+    document.getElementById('login-form').addEventListener('submit',(e)=>{
+      e.preventDefault(); localStorage.setItem('vm_user', document.getElementById('email').value); alert('Logged in (demo)'); location.href='index.html';
+    });
+  </script>
+</body>
+</html>

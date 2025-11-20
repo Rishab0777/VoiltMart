@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>VoltMart — Electronics</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><div class="logo">⚡</div><div>VoltMart</div></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+      <a href="login.html" class="btn">Login</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Electronics that light up your world.<br><span style="color:var(--neon-cyan)">Level up your tech game.</span></h1>
+        <p class="small">Shop bold electronic essentials with a futuristic interface and effortless navigation.
+</p>
+
+        <div class="category-grid">
+          <button class="chip active" data-cat="all">All</button>
+          <button class="chip" data-cat="headphones">Headphones</button>
+          <button class="chip" data-cat="smartwatches">Smartwatches</button>
+          <button class="chip" data-cat="phones">Phones</button>
+          <button class="chip" data-cat="accessories">Accessories</button>
+          <button class="chip" data-cat="speakers">Speakers</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img class="hero-image" src="images/ip.webp" alt="electronics">
+      </div>
+    </section>
+
+    <section>
+      <h2 style="margin-top:20px">Featured products</h2>
+      <div id="products" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> VoltMart </footer>
+
+  <script src="products.js"></script>
+  <script src="scripts.js"></script>
+  <script>initHome();</script>
+</body>
+</html>
